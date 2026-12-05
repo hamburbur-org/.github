@@ -50,9 +50,9 @@ Just high quality stuff that people want.
 
 <br>
 
-[**Website**](https://hamburbur.org/) ・
-[**Download**](https://github.com/hamburbur-org/hamburbur/releases/latest) ・
-[**Discord**](https://hamburbur.org/discord) ・
+[**Website**](https://hamburbur.org/) -
+[**Download**](https://github.com/hamburbur-org/hamburbur/releases/latest) -
+[**Discord**](https://hamburbur.org/discord) -
 [**Plugin Template**](https://github.com/hamburbur-org/hamburburPluginTemplate)
 
 </div>
@@ -69,7 +69,7 @@ It focuses on giving you a powerful modding experience while keeping the actual 
     <img src="https://hamburbur.org/menu_front.png" alt="Menu Preview">
 </p>
 
-### ✨ Highlights
+### Highlights
 
 - Highly customizable themes and UI
 - Dedicated plugin system
@@ -82,7 +82,7 @@ It focuses on giving you a powerful modding experience while keeping the actual 
 
 ---
 
-## 🧩 Our Projects
+## Our Projects
 
 <table>
 <tr>
@@ -185,7 +185,7 @@ or visit
 
 ---
 
-## 🧑‍💻 Developers
+## Developers
 
 Want to make something for hamburbur?
 
